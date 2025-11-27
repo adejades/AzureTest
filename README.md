@@ -1,0 +1,2 @@
+# AzureTest
+For Azure Class
